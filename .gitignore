@@ -20,3 +20,9 @@ build/
 .cache/
 
 /Dockerfile
+
+.env
+.venv/
+requirements-windows.txt
+# Chainlit generated files
+.chainlit/
